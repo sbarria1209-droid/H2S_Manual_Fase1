@@ -1,35 +1,20 @@
-# Manual interactivo Bambu Lab H2S — Fase 1
+# Manual H2S
 
-Paquete completo del manual, publicado en su archivo ZIP original.
+**[ABRIR MANUAL H2S EN EL NAVEGADOR](https://sbarria1209-droid.github.io/H2S_Manual_Fase1/Manual-H2S.html)**
 
-## Descargar
+Página web pública y compartible. No requiere descargar el ZIP, instalar programas ni iniciar sesión.
 
-**[Descargar H2S_Manual_Fase1.zip](https://github.com/sbarria1209-droid/H2S_Manual_Fase1/releases/download/v0.2-fase1/H2S_Manual_Fase1.zip)**
+El manual abre directamente con sus imágenes, guías, navegación y documentos relacionados.
 
-La descarga es pública y no requiere iniciar sesión ni tener cuenta de GitHub.
+## Archivos del manual
 
-[Ver la publicación y sus archivos](https://github.com/sbarria1209-droid/H2S_Manual_Fase1/releases/tag/v0.2-fase1).
+- `02_Prototipo_Navegable/Manual-H2S.html`: página principal del manual.
+- `02_Prototipo_Navegable/assets/` y `data/`: estilos, código y datos.
+- `BAMBULAB_H2S_MANUAL/`: imágenes.
+- `01_Documentos_Fase1/`: documentación.
+- `_herramientas/`: herramientas originales.
 
-## Cómo abrir el manual
+Todos los archivos y carpetas del paquete están guardados en este repositorio.
+El ZIP original se conserva en [Releases](https://github.com/sbarria1209-droid/H2S_Manual_Fase1/releases/tag/v0.2-fase1).
 
-1. Descarga y extrae el ZIP completo.
-2. Abre `H2S_Manual_Fase1/00_LEEME.html` para ver la introducción.
-3. Para usar el manual interactivo, abre `H2S_Manual_Fase1/02_Prototipo_Navegable/index.html` en tu navegador.
-4. Mantén juntas las carpetas `02_Prototipo_Navegable` y `BAMBULAB_H2S_MANUAL` para conservar las imágenes y los enlaces.
-
-## Contenido del paquete
-
-- Documentos de planificación, índice y bocetos de interfaz.
-- Prototipo navegable del manual.
-- Imágenes, listas de revisión, guías paso a paso y fuentes.
-- Herramientas incluidas en el paquete original.
-
-El contenido completo se distribuye en el ZIP adjunto a la publicación. La opción **Code → Download ZIP** descarga solamente los archivos del repositorio; utiliza el enlace de descarga de arriba para obtener el manual completo.
-
-## Integridad del archivo
-
-- Archivo: `H2S_Manual_Fase1.zip`
-- Tamaño: 65,000,712 bytes
-- SHA-256: `774c176dbc96e8d76e838fe5492ffb8cbc741c098c25cdd0cd2010fd7fb09d44`
-
-El ZIP original no se ha modificado. Se conservan sus avisos, atribuciones y condiciones de uso. Las imágenes y marcas pertenecen a sus respectivos titulares; esta publicación no añade una licencia sobre materiales de terceros.
+Las imágenes y marcas pertenecen a sus respectivos titulares. Se conservan los avisos y atribuciones del paquete original.
