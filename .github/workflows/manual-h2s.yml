@@ -4,6 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
+  actions: read
   contents: write
   pages: write
   id-token: write
@@ -36,6 +37,26 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+      - name: Esperar disponibilidad del sitio preparado
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPOSITORY: ${{ github.repository }}
+          GH_RUN_ID: ${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          url = f"https://api.github.com/repos/{os.environ['GH_REPOSITORY']}/actions/runs/{os.environ['GH_RUN_ID']}/artifacts"
+          for attempt in range(18):
+              request = urllib.request.Request(url, headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(request) as response:
+                  artifacts = json.load(response)["artifacts"]
+              if any(item["name"] == "github-pages" and not item["expired"] for item in artifacts):
+                  print("Sitio preparado disponible para publicación.")
+                  break
+              time.sleep(5)
+          else:
+              raise RuntimeError("El sitio preparado aún no está disponible")
+          PY
       - name: Publicar la página web
         id: deployment
         uses: actions/deploy-pages@v4
